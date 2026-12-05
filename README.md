@@ -1,17 +1,17 @@
 # Sistema de notas escolares
 
-Uma breve descrição explicando o que é o projeto e qual problema ele busca resolver.
+Um sistema desenvolvido em Python para registrar informações de estudantes, calcular suas médias e verificar seus resultados escolares.
 
 ## Sobre o projeto
 
-Explique a ideia, o objetivo e como o sistema funciona.
+A ideia do projeto é desenvolver um sistema simples para trabalhar com notas escolares, permitindo registrar o nome do estudante, calcular sua média e verificar sua situação final.
 
 ## Funcionalidades
 
-- Nome do(a) estudante(a)
-- Média total das notas
-- Avaliação do(a) aluno(a) (de A a F)
-- Verificação se Passou ou Reprovou 
+- Nome do(a) estudante(a).
+- Média total das notas.
+- Avaliação do(a) aluno(a) (de A a F).
+- Verificação se passou ou reprovou.
 
 ## Tecnologias utilizadas
 
@@ -21,8 +21,7 @@ Explique a ideia, o objetivo e como o sistema funciona.
 
 1. Clone este repositório.
 2. Entre na pasta do projeto.
-3. Instale as dependências, caso necessário.
-4. Execute o programa.
+3. Execute o programa com `python sistem_notas.py`.
 
 ## Estrutura do projeto
 
@@ -30,12 +29,12 @@ Explique a ideia, o objetivo e como o sistema funciona.
 notas_escolares/
 ├── sistem_notas.py
 ├── README.md
-└── screenshots
+└── screenshots/
 ```
 
 ## Aprendizados
 
-Descreva os principais conceitos e habilidades praticados durante o desenvolvimento.
+Projeto desenvolvido para praticar lógica de programação, operações matemáticas, variáveis e estruturas condicionais.
 
 ## Autor
 
